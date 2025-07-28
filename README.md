@@ -7,6 +7,8 @@
 - 😄 Gender: male
 - ⚡ Fun fact: Time never rewinds—make every moment count!
 
+Check out my skills: [My Portfolio](https://mohddawood.vercel.app)
+
 
 # Most Used Languages
 
