@@ -2,7 +2,7 @@
 
 - 👋 Hi, I’m @MohdDawoodO
 - 💻 Frontend developer passionate about crafting sleek, responsive, and user-friendly web experiences.
-- 💪 Sklls include: HTML | CSS | Javascript | Typescript | React | Tailwind
+- 💪 Sklls include: HTML | CSS | Javascript | Typescript | React | Tailwind | Next.js
 - 📫 You can reach me at serious_17O@outlook.com and serious17org@gmail.com
 - 😄 Gender: male
 - ⚡ Fun fact: Time never rewinds—make every moment count!
