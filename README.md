@@ -1,21 +1,21 @@
-# About Me
+## About Me
 
-- 👋 Hi, I’m @MohdDawoodO
-- 💻 Frontend developer passionate about crafting sleek, responsive, and user-friendly web experiences.
-- 💪 Sklls include: HTML | CSS | Javascript | Typescript | React | Tailwind | Next.js
-- 📫 You can reach me at serious_17O@outlook.com and serious17org@gmail.com
-- 😄 Gender: male
-- ⚡ Fun fact: Time never rewinds—make every moment count!
+I'm a web developer focused on building web applications with **TypeScript, React, and Next.js**.
 
-Check out my skills: [My Portfolio](https://mohddawood.vercel.app)
+Most of my work revolves around frontend development, UI design, and building functional full-stack applications. I've worked with authentication, authorization, database design, media uploads, and server-side operations using Next.js.
 
+I enjoy working on projects from scratch, figuring things out independently, and paying attention to both the design and functionality of what I build.
 
-# Most Used Languages
+Currently, I'm learning **NestJS** to strengthen my backend knowledge, work with REST APIs, and gain experience building applications in a dedicated backend environment.
 
-![https://github-readme-stats.vercel.app/api/top-langs/?username=MohdDawoodO&layout=compact&theme=radical](https://github-readme-stats.vercel.app/api/top-langs/?username=MohdDawoodO&layout=compact&theme=radical)
+### Technologies
 
+- **Languages:** JavaScript, TypeScript, HTML, CSS, SCSS
+- **Frontend:** React, Next.js, Tailwind CSS, shadcn/ui
+- **State Management:** Zustand, Jotai
+- **Backend:** Next.js server-side development, Drizzle ORM, Better Auth
+- **Database:** PostgreSQL, Neon
+- **Currently Learning:** NestJS, REST APIs
 
-<!---
-MohdDawoodO/MohdDawoodO is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- Check out my skills at [my portfolio](https://mohddawood.vercel.app)
+- Contact me at [serious_17O@outlook.com](mailto:serious_17O@outlook.com) or [serious17org@gmail.com](mailto:serious17org@gmail.com)
