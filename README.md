@@ -10,7 +10,7 @@ Currently, I'm learning **NestJS** to strengthen my backend knowledge, work with
 
 ### Technologies
 
-- **Languages:** JavaScript, TypeScript, HTML, CSS, SCSS
+- **Languages:** HTML, CSS, SCSS, JavaScript, TypeScript
 - **Frontend:** React, Next.js, Tailwind CSS, shadcn/ui
 - **State Management:** Zustand, Jotai
 - **Backend:** Next.js server-side development, Drizzle ORM, Better Auth
